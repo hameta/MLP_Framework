@@ -40,8 +40,8 @@ public:
 
 
 // pybind11 module
-PYBIND11_MODULE(mlp_backend, m) {
-    m.doc() = "C++ Multi-Layer Perceptron Backend";
+PYBIND11_MODULE(mlp_framework, m) {
+    m.doc() = "C++ Multi-Layer Perceptron Framework";
 
     // ACTIVATION FUNCTIONS
 
