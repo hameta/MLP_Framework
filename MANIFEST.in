@@ -1,0 +1,2 @@
+include src/*.h src/*.cpp bind/*.cpp win_compat.h
+recursive-include mlp_framework-stubs *.pyi
